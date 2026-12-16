@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datasets and videos
+data/
+inputs/
+*.mp4
+*.avi
+*.mov
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Generated outputs
+outputs/
+runs/
+
+# Private configuration
+.env
+.env.*
+.vscode/
+
+# Large archives
+*.zip

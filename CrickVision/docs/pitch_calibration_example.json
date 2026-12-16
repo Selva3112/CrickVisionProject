@@ -1,0 +1,10 @@
+{
+  "coordinate_system": "normalized_pitch_plane",
+  "instructions": "Replace illustrative coordinates with your manually marked pitch corners for each stable camera segment; order TL, TR, BR, BL. This is NOT real calibrated footage.",
+  "segments": {
+    "1": {
+      "image_size": [800, 450],
+      "source_corners_xy": [[95, 90], [705, 90], [705, 418], [95, 418]]
+    }
+  }
+}
